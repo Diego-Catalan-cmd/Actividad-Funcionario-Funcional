@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primer Formulario</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <img src="assets/img/logo.png" alt="Mi Logo" id="mi-logo">
+    
+    <h1>Registro de Alumno</h1>
+
+    <form id="mi-formulario">
+        
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+        <br><br>
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" required>
+        <br><br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" required>
+        <br><br>
+
+        <label for="pais">País:</label>
+        <select id="pais" required>
+            <option value="">Selecciona...</option>
+            <option value="chile">Chile</option>
+            <option value="otro">Otro país</option>
+        </select>
+        <br><br>
+
+        <label>Nivel:</label>
+        <input type="radio" id="basico" name="nivel" value="basico" required>
+        <label for="basico">Básico</label>
+        
+        <input type="radio" id="avanzado" name="nivel" value="avanzado">
+        <label for="avanzado">Avanzado</label>
+        <br><br>
+
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <input type="checkbox" id="terminos" required>
+        <label for="terminos">Acepto las reglas</label>
+        <br><br>
+
+        <button type="submit" id="boton-enviar">Enviar Datos</button>
+        
+    </form>
+
+    <script src="assets/js/script.js"></script>
+    
+</body>
+</html>
